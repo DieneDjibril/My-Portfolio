@@ -266,8 +266,8 @@ export const projects = [
     title: 'Haskè Health',
     client: 'Public health reports · Haskè Conseil',
     description:
-      'Bilingual (EN/FR) animated website with statistics and charts, publishing 4 reports on school health and a series of downloadable opinion pieces.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'i18n', 'Data viz'],
+      'Bilingual (EN/FR) animated website, live at haske.health, publishing 4 research reports on school-based HPV vaccine delivery (Tanzania, Indonesia, Côte d’Ivoire and a 7-country analysis), with key figures, charts and downloadable articles. French translation of all content.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'i18n', 'Data viz', 'GitHub', 'Netlify'],
   },
   {
     ...projectBase('GSCE-Shop'),
