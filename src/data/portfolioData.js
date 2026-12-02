@@ -286,15 +286,14 @@ export const projects = [
     preview: true, // aperçu en direct dans une fenêtre (le site doit autoriser l'intégration en iframe)
   },
   {
-    // URL Netlify provisoire, à remplacer par le domaine définitif
     title: 'Haskè Health',
     client: 'Rapports de santé publique · Haskè Conseil',
     description:
-      'Site bilingue (EN/FR) et animé, avec statistiques et graphiques, pour diffuser 4 rapports sur la santé scolaire et une série d’articles d’opinion téléchargeables.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'i18n', 'Data viz'],
+      'Site bilingue (EN/FR) et animé, en ligne sur haske.health, qui diffuse 4 rapports de recherche sur la vaccination HPV en milieu scolaire (Tanzanie, Indonésie, Côte d’Ivoire et une analyse sur 7 pays), avec chiffres clés, graphiques et articles téléchargeables. Traduction française de l’ensemble des contenus.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'i18n', 'Data viz', 'GitHub', 'Netlify'],
     category: 'Web',
     image: imgHealth,
-    link: 'https://haskehealth.netlify.app',
+    link: 'https://haske.health',
     preview: true,
   },
   {
